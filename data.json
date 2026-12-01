@@ -1,39 +1,6 @@
 {
- "updated": "2026-12-01 07:23",
+ "updated": "2026-12-02 00:54",
  "kofa": [
-  {
-   "date": "2026-12-01",
-   "time": "13:00",
-   "room": "1관",
-   "title": "가고파",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010756",
-   "director": "곽정환",
-   "year": "1984년",
-   "runtime": "110분",
-   "program": "별들의 시간 불멸의 신화, 배우 이순재·윤일봉·김지미 1주기 추모전"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "16:00",
-   "room": "2관",
-   "title": "사격장의 아이들",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010758",
-   "director": "김수용",
-   "year": "1967년",
-   "runtime": "85분",
-   "program": "별들의 시간 불멸의 신화, 배우 이순재·윤일봉·김지미 1주기 추모전"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "18:30",
-   "room": "1관",
-   "title": "집념",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010753",
-   "director": "최인현",
-   "year": "1976년",
-   "runtime": "145분",
-   "program": "별들의 시간 불멸의 신화, 배우 이순재·윤일봉·김지미 1주기 추모전"
-  },
   {
    "date": "2026-12-02",
    "time": "14:00",
@@ -245,9 +212,9 @@
   }
  ],
  "postcrossing": {
-  "members": 806259,
-  "traveling": 455693,
-  "received": 89360963
+  "members": 806059,
+  "traveling": 458690,
+  "received": 89369846
  },
  "court": {
   "benches": [
@@ -555,7 +522,7 @@
   ]
  },
  "geo": {
-  "updated": "2026-12-01 07:23",
+  "updated": "2026-12-02 00:54",
   "caches": [
    {
     "code": "GC3B4QM",
