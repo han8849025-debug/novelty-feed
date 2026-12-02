@@ -1,39 +1,6 @@
 {
- "updated": "2026-12-02 00:54",
+ "updated": "2026-12-03 00:02",
  "kofa": [
-  {
-   "date": "2026-12-02",
-   "time": "14:00",
-   "room": "2관",
-   "title": "나무들 비탈에 서다",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010752",
-   "director": "최하원",
-   "year": "1968년",
-   "runtime": "108분",
-   "program": "별들의 시간 불멸의 신화, 배우 이순재·윤일봉·김지미 1주기 추모전"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "17:00",
-   "room": "2관",
-   "title": "눈 둘 데가 없네",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010730",
-   "director": "홍상수",
-   "year": "2026년",
-   "runtime": "72분",
-   "program": "12월 프로그래머의 초이스"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "19:00",
-   "room": "1관",
-   "title": "을화",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010760",
-   "director": "변장호",
-   "year": "1979년",
-   "runtime": "100분",
-   "program": "별들의 시간 불멸의 신화, 배우 이순재·윤일봉·김지미 1주기 추모전"
-  },
   {
    "date": "2026-12-03",
    "time": "13:00",
@@ -212,9 +179,9 @@
   }
  ],
  "postcrossing": {
-  "members": 806059,
-  "traveling": 458690,
-  "received": 89369846
+  "members": 806149,
+  "traveling": 462138,
+  "received": 89381989
  },
  "court": {
   "benches": [
@@ -522,7 +489,7 @@
   ]
  },
  "geo": {
-  "updated": "2026-12-02 00:54",
+  "updated": "2026-12-03 00:02",
   "caches": [
    {
     "code": "GC3B4QM",
