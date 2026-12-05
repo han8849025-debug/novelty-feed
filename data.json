@@ -1,17 +1,6 @@
 {
- "updated": "2026-12-05 20:46",
+ "updated": "2026-12-06 05:20",
  "kofa": [
-  {
-   "date": "2026-12-05",
-   "time": "16:00",
-   "room": "2관",
-   "title": "빙점",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010759",
-   "director": "김수용",
-   "year": "1967년",
-   "runtime": "87분",
-   "program": "별들의 시간 불멸의 신화, 배우 이순재·윤일봉·김지미 1주기 추모전"
-  },
   {
    "date": "2026-12-08",
    "time": "13:00",
@@ -124,9 +113,9 @@
   }
  ],
  "postcrossing": {
-  "members": 806116,
-  "traveling": 466601,
-  "received": 89420969
+  "members": 806232,
+  "traveling": 467814,
+  "received": 89427214
  },
  "court": {
   "benches": [
@@ -416,7 +405,7 @@
   ]
  },
  "geo": {
-  "updated": "2026-12-05 11:51",
+  "updated": "2026-12-06 05:20",
   "caches": [
    {
     "code": "GC3B4QM",
