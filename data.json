@@ -1,39 +1,6 @@
 {
- "updated": "2026-12-08 13:16",
+ "updated": "2026-12-09 03:07",
  "kofa": [
-  {
-   "date": "2026-12-08",
-   "time": "13:00",
-   "room": "2관",
-   "title": "눈 둘 데가 없네",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010730",
-   "director": "홍상수",
-   "year": "2026년",
-   "runtime": "72분",
-   "program": "12월 프로그래머의 초이스"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "15:00",
-   "room": "2관",
-   "title": "폭설(한글자막 CC)",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010762",
-   "director": "홍의정,박선우",
-   "year": "2026년",
-   "runtime": "89분",
-   "program": "가치봄영화 특별상영"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "19:00",
-   "room": "1관",
-   "title": "정글스토리",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010777",
-   "director": "김홍준",
-   "year": "1996년",
-   "runtime": "87분",
-   "program": "30주년 특별 상영"
-  },
   {
    "date": "2026-12-09",
    "time": "19:00",
@@ -553,9 +520,9 @@
   }
  ],
  "postcrossing": {
-  "members": 805975,
-  "traveling": 477542,
-  "received": 89451199
+  "members": 806071,
+  "traveling": 477940,
+  "received": 89460123
  },
  "court": {
   "benches": [
@@ -872,7 +839,7 @@
   ]
  },
  "geo": {
-  "updated": "2026-12-08 13:16",
+  "updated": "2026-12-09 03:07",
   "caches": [
    {
     "code": "GC3B4QM",
