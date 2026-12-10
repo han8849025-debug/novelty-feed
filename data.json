@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 05:39",
+ "updated": "2026-12-10 18:26",
  "kofa": [
   {
    "date": "2026-12-10",
@@ -91,6 +91,17 @@
   },
   {
    "date": "2026-12-23",
+   "time": "15:00",
+   "room": "1관",
+   "title": "아가미",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010776",
+   "director": "안재훈",
+   "year": "2026년",
+   "runtime": "106분",
+   "program": "매일매일 안재훈: 치유의 힘이 있는 그림, 감동이 있는 빛깔"
+  },
+  {
+   "date": "2026-12-23",
    "time": "19:00",
    "room": "1관",
    "title": "산양들",
@@ -165,6 +176,17 @@
    "year": "2026년",
    "runtime": "68분",
    "program": "영화와 공간: 뉴욕 Part 2"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "14:00",
+   "room": "2관",
+   "title": "소중한 날의 꿈",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010773",
+   "director": "안재훈, 한혜진",
+   "year": "2011년",
+   "runtime": "100분",
+   "program": "매일매일 안재훈: 치유의 힘이 있는 그림, 감동이 있는 빛깔"
   },
   {
    "date": "2026-12-26",
@@ -509,9 +531,9 @@
   }
  ],
  "postcrossing": {
-  "members": 806270,
-  "traveling": 477379,
-  "received": 89476491
+  "members": 806020,
+  "traveling": 478302,
+  "received": 89480849
  },
  "court": {
   "benches": [
@@ -801,7 +823,7 @@
   ]
  },
  "geo": {
-  "updated": "2026-12-10 05:39",
+  "updated": "2026-12-10 18:26",
   "caches": [
    {
     "code": "GC3B4QM",
@@ -957,9 +979,9 @@
     "terrain": "1",
     "size": "micro",
     "hidden": "2010-10-01",
-    "found": 49,
+    "found": 50,
     "last": {
-     "date": "2026-08-13",
+     "date": "2026-12-10",
      "type": "Found it"
     }
    },
@@ -1796,6 +1818,15 @@
   ],
   "logs": [
    {
+    "date": "2026-12-10",
+    "type": "Found it",
+    "user": "IdEC0",
+    "text": "TFTC :)",
+    "code": "GC2G21N",
+    "name": "NSC #8: Wooden Wall",
+    "url": "https://www.geocaching.com/geocache/GC2G21N"
+   },
+   {
     "date": "2026-11-01",
     "type": "Didn't find it",
     "user": "soy0",
@@ -1857,15 +1888,6 @@
     "code": "GC3KG1X",
     "name": "Can coins be a treasure?",
     "url": "https://www.geocaching.com/geocache/GC3KG1X"
-   },
-   {
-    "date": "2026-06-28",
-    "type": "Didn't find it",
-    "user": "patatromb",
-    "text": "searched for it quite a long time, no success.",
-    "code": "GC6J0QN",
-    "name": "Disabled-Friendly Trail",
-    "url": "https://www.geocaching.com/geocache/GC6J0QN"
    }
   ]
  }
