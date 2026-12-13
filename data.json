@@ -1,28 +1,6 @@
 {
- "updated": "2026-12-12 23:41",
+ "updated": "2026-12-13 14:55",
  "kofa": [
-  {
-   "date": "2026-12-12",
-   "time": "15:00",
-   "room": "2관",
-   "title": "[포럼 2] 홍기선 감독의 영화 세계와 현재적 의미",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010770",
-   "director": "",
-   "year": "",
-   "runtime": "170분",
-   "program": "낮은 곳으로 향한 카메라, 멈추지 않는 선택: 홍기선 감독 10주기 추모전"
-  },
-  {
-   "date": "2026-12-12",
-   "time": "18:30",
-   "room": "2관",
-   "title": "1급기밀",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010768",
-   "director": "홍기선",
-   "year": "2016년",
-   "runtime": "100분",
-   "program": "낮은 곳으로 향한 카메라, 멈추지 않는 선택: 홍기선 감독 10주기 추모전"
-  },
   {
    "date": "2026-12-22",
    "time": "14:00",
@@ -498,9 +476,9 @@
   }
  ],
  "postcrossing": {
-  "members": 806011,
-  "traveling": 476861,
-  "received": 89514633
+  "members": 805922,
+  "traveling": 477479,
+  "received": 89521627
  },
  "court": {
   "benches": [
@@ -781,7 +759,7 @@
   ]
  },
  "geo": {
-  "updated": "2026-12-12 23:41",
+  "updated": "2026-12-13 14:55",
   "caches": [
    {
     "code": "GC3B4QM",
@@ -824,9 +802,9 @@
     "terrain": "3",
     "size": "small",
     "hidden": "2019-12-07",
-    "found": 3,
+    "found": 4,
     "last": {
-     "date": "2023-06-24",
+     "date": "2026-12-13",
      "type": "Found it"
     }
    },
@@ -1776,6 +1754,15 @@
   ],
   "logs": [
    {
+    "date": "2026-12-13",
+    "type": "Found it",
+    "user": "wonkoo1",
+    "text": "날씨가 흐리지만 영하의 날씨는 아니여서 푸근하게 느껴집니다 캐시통을 보니 어릴 적 마당에 김치랑 무랑 저장하려고 땅을 파서 장독을 묻은 후 겨울내내 아침마다 바가지를 들고나가 얼음을 깨고 조금씩 잘라서 꺼내오던 생각이 납니다 올라온 김에 국사봉에 올라",
+    "code": "GC8GR8P",
+    "name": "Kimchi",
+    "url": "https://www.geocaching.com/geocache/GC8GR8P"
+   },
+   {
     "date": "2026-12-10",
     "type": "Found it",
     "user": "IdEC0",
@@ -1837,15 +1824,6 @@
     "code": "GC2G21N",
     "name": "NSC #8: Wooden Wall",
     "url": "https://www.geocaching.com/geocache/GC2G21N"
-   },
-   {
-    "date": "2026-07-19",
-    "type": "Didn't find it",
-    "user": "gaezoom",
-    "text": "공사중",
-    "code": "GC3KG1X",
-    "name": "Can coins be a treasure?",
-    "url": "https://www.geocaching.com/geocache/GC3KG1X"
    }
   ]
  }
