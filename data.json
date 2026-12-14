@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 06:20",
+ "updated": "2026-12-14 22:53",
  "kofa": [
   {
    "date": "2026-12-22",
@@ -69,6 +69,17 @@
   },
   {
    "date": "2026-12-24",
+   "time": "13:00",
+   "room": "1관",
+   "title": "소중한 날의 꿈",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010773",
+   "director": "안재훈, 한혜진",
+   "year": "2011년",
+   "runtime": "100분",
+   "program": "매일매일 안재훈: 치유의 힘이 있는 그림, 감동이 있는 빛깔"
+  },
+  {
+   "date": "2026-12-24",
    "time": "15:00",
    "room": "2관",
    "title": "지옥만세",
@@ -112,6 +123,17 @@
    "program": "영화와 공간: 뉴욕 Part 2"
   },
   {
+   "date": "2026-12-25",
+   "time": "19:30",
+   "room": "2관",
+   "title": "무녀도",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010775",
+   "director": "안재훈",
+   "year": "2021년",
+   "runtime": "85분",
+   "program": "매일매일 안재훈: 치유의 힘이 있는 그림, 감동이 있는 빛깔"
+  },
+  {
    "date": "2026-12-26",
    "time": "13:30",
    "room": "1관",
@@ -121,17 +143,6 @@
    "year": "2026년",
    "runtime": "68분",
    "program": "영화와 공간: 뉴욕 Part 2"
-  },
-  {
-   "date": "2026-12-26",
-   "time": "14:00",
-   "room": "2관",
-   "title": "소중한 날의 꿈",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010773",
-   "director": "안재훈, 한혜진",
-   "year": "2011년",
-   "runtime": "100분",
-   "program": "매일매일 안재훈: 치유의 힘이 있는 그림, 감동이 있는 빛깔"
   },
   {
    "date": "2026-12-26",
@@ -154,6 +165,17 @@
    "year": "1986년",
    "runtime": "94분",
    "program": "영화와 공간: 뉴욕 Part 2"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "18:30",
+   "room": "2관",
+   "title": "메밀꽃, 운수 좋은 날, 그리고 봄봄",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010774",
+   "director": "안재훈,한혜진",
+   "year": "2014년",
+   "runtime": "90분",
+   "program": "매일매일 안재훈: 치유의 힘이 있는 그림, 감동이 있는 빛깔"
   },
   {
    "date": "2026-12-29",
@@ -476,9 +498,9 @@
   }
  ],
  "postcrossing": {
-  "members": 806112,
-  "traveling": 482629,
-  "received": 89528894
+  "members": 806117,
+  "traveling": 485282,
+  "received": 89534807
  },
  "court": {
   "benches": [
@@ -759,7 +781,7 @@
   ]
  },
  "geo": {
-  "updated": "2026-12-14 06:20",
+  "updated": "2026-12-14 22:53",
   "caches": [
    {
     "code": "GC3B4QM",
