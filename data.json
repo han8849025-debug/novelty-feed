@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 14:52",
+ "updated": "2026-12-17 02:02",
  "kofa": [
   {
    "date": "2026-12-22",
@@ -233,6 +233,50 @@
    "program": "영화와 공간: 뉴욕 Part 2"
   },
   {
+   "date": "2026-12-31",
+   "time": "19:00",
+   "room": "2관",
+   "title": "대만구의 갈비뼈",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010811",
+   "director": "저우타오",
+   "year": "2026년",
+   "runtime": "70분",
+   "program": "2026 사사로운 영화리스트 Part 1"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "12:30",
+   "room": "2관",
+   "title": "안개 속의 코끼리",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010807",
+   "director": "아비나시 비크람 샤",
+   "year": "2026년",
+   "runtime": "103분",
+   "program": "2026 사사로운 영화리스트 Part 1"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "15:00",
+   "room": "1관",
+   "title": "디거",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010813",
+   "director": "알레한드로 곤잘레스 이냐리투",
+   "year": "2026년",
+   "runtime": "129분",
+   "program": "2026 사사로운 영화리스트 Part 1"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "18:00",
+   "room": "2관",
+   "title": "크로노바이저",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010808",
+   "director": "잭 오언, 케빈 워커",
+   "year": "2026년",
+   "runtime": "99분",
+   "program": "2026 사사로운 영화리스트 Part 1"
+  },
+  {
    "date": "2027-01-05",
    "time": "16:00",
    "room": "1관",
@@ -253,6 +297,39 @@
    "year": "1988년",
    "runtime": "114분",
    "program": "영화와 공간: 뉴욕 Part 2"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "14:00",
+   "room": "2관",
+   "title": "호수",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010812",
+   "director": "파브리스 아라그노",
+   "year": "2025년",
+   "runtime": "75분",
+   "program": "2026 사사로운 영화리스트 Part 1"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "16:00",
+   "room": "2관",
+   "title": "발보나 이야기",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010809",
+   "director": "호세 루이스 게린",
+   "year": "2025년",
+   "runtime": "124분",
+   "program": "2026 사사로운 영화리스트 Part 1"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "19:00",
+   "room": "1관",
+   "title": "붉은 바위에 아이들이 있다",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010810",
+   "director": "브뤼노 뒤몽",
+   "year": "2026년",
+   "runtime": "91분",
+   "program": "2026 사사로운 영화리스트 Part 1"
   },
   {
    "date": "2027-01-07",
@@ -288,6 +365,72 @@
    "program": "영화와 공간: 뉴욕 Part 2"
   },
   {
+   "date": "2027-01-08",
+   "time": "15:00",
+   "room": "1관",
+   "title": "나의 불온한 친구들 1부 - 모스크바의 마지막 공기 [챕터1~3]",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010802",
+   "director": "줄리아 로크테브, 안나 넴제르",
+   "year": "2024년",
+   "runtime": "198분",
+   "program": "2026 사사로운 영화리스트 Part 1"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "19:00",
+   "room": "1관",
+   "title": "나의 불온한 친구들 1부 - 모스크바의 마지막 공기 [챕터4~5]",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010803",
+   "director": "줄리아 로크테브, 안나 넴제르",
+   "year": "2024년",
+   "runtime": "125분",
+   "program": "2026 사사로운 영화리스트 Part 1"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "13:00",
+   "room": "1관",
+   "title": "나의 불온한 친구들 2부 - 탈출 [챕터1~3]",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010804",
+   "director": "줄리아 로크테프, 안나 넴제르",
+   "year": "2026년",
+   "runtime": "192분",
+   "program": "2026 사사로운 영화리스트 Part 1"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "17:00",
+   "room": "1관",
+   "title": "나의 불온한 친구들 2부 - 탈출 [챕터4~5]",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010805",
+   "director": "줄리아 로크테프, 안나 넴제르",
+   "year": "2026년",
+   "runtime": "164분",
+   "program": "2026 사사로운 영화리스트 Part 1"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "15:00",
+   "room": "1관",
+   "title": "나의 불온한 친구들 1부 - 모스크바의 마지막 공기 [챕터1~3]",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010802",
+   "director": "줄리아 로크테브, 안나 넴제르",
+   "year": "2024년",
+   "runtime": "198분",
+   "program": "2026 사사로운 영화리스트 Part 1"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "19:00",
+   "room": "1관",
+   "title": "나의 불온한 친구들 1부 - 모스크바의 마지막 공기 [챕터4~5]",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010803",
+   "director": "줄리아 로크테브, 안나 넴제르",
+   "year": "2024년",
+   "runtime": "125분",
+   "program": "2026 사사로운 영화리스트 Part 1"
+  },
+  {
    "date": "2027-01-13",
    "time": "16:00",
    "room": "1관",
@@ -308,6 +451,28 @@
    "year": "1990년",
    "runtime": "103분",
    "program": "영화와 공간: 뉴욕 Part 2"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "13:30",
+   "room": "1관",
+   "title": "나의 불온한 친구들 2부 - 탈출 [챕터1~3]",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010804",
+   "director": "줄리아 로크테프, 안나 넴제르",
+   "year": "2026년",
+   "runtime": "192분",
+   "program": "2026 사사로운 영화리스트 Part 1"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "18:30",
+   "room": "1관",
+   "title": "나의 불온한 친구들 2부 - 탈출 [챕터4~5]",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010805",
+   "director": "줄리아 로크테프, 안나 넴제르",
+   "year": "2026년",
+   "runtime": "164분",
+   "program": "2026 사사로운 영화리스트 Part 1"
   },
   {
    "date": "2027-01-15",
@@ -409,6 +574,39 @@
    "program": "영화와 공간: 뉴욕 Part 2"
   },
   {
+   "date": "2027-01-20",
+   "time": "14:00",
+   "room": "2관",
+   "title": "안개 속의 코끼리",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010807",
+   "director": "아비나시 비크람 샤",
+   "year": "2026년",
+   "runtime": "103분",
+   "program": "2026 사사로운 영화리스트 Part 1"
+  },
+  {
+   "date": "2027-01-20",
+   "time": "17:00",
+   "room": "2관",
+   "title": "대만구의 갈비뼈",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010811",
+   "director": "저우타오",
+   "year": "2026년",
+   "runtime": "70분",
+   "program": "2026 사사로운 영화리스트 Part 1"
+  },
+  {
+   "date": "2027-01-20",
+   "time": "19:00",
+   "room": "2관",
+   "title": "크로노바이저",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010808",
+   "director": "잭 오언, 케빈 워커",
+   "year": "2026년",
+   "runtime": "99분",
+   "program": "2026 사사로운 영화리스트 Part 1"
+  },
+  {
    "date": "2027-01-21",
    "time": "16:00",
    "room": "1관",
@@ -464,6 +662,39 @@
    "program": "영화와 공간: 뉴욕 Part 2"
   },
   {
+   "date": "2027-01-23",
+   "time": "17:00",
+   "room": "1관",
+   "title": "꿈꾸던 모험",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010806",
+   "director": "발레스카 그리스바흐",
+   "year": "2026년",
+   "runtime": "164분",
+   "program": "2026 사사로운 영화리스트 Part 1"
+  },
+  {
+   "date": "2027-01-26",
+   "time": "16:00",
+   "room": "1관",
+   "title": "붉은 바위에 아이들이 있다",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010810",
+   "director": "브뤼노 뒤몽",
+   "year": "2026년",
+   "runtime": "91분",
+   "program": "2026 사사로운 영화리스트 Part 1"
+  },
+  {
+   "date": "2027-01-26",
+   "time": "19:00",
+   "room": "2관",
+   "title": "발보나 이야기",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010809",
+   "director": "호세 루이스 게린",
+   "year": "2025년",
+   "runtime": "124분",
+   "program": "2026 사사로운 영화리스트 Part 1"
+  },
+  {
    "date": "2027-01-27",
    "time": "16:00",
    "room": "1관",
@@ -484,13 +715,46 @@
    "year": "1961년",
    "runtime": "110분",
    "program": "영화와 공간: 뉴욕 Part 2"
+  },
+  {
+   "date": "2027-01-28",
+   "time": "13:00",
+   "room": "1관",
+   "title": "디거",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010813",
+   "director": "알레한드로 곤잘레스 이냐리투",
+   "year": "2026년",
+   "runtime": "129분",
+   "program": "2026 사사로운 영화리스트 Part 1"
+  },
+  {
+   "date": "2027-01-28",
+   "time": "16:00",
+   "room": "1관",
+   "title": "꿈꾸던 모험",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010806",
+   "director": "발레스카 그리스바흐",
+   "year": "2026년",
+   "runtime": "164분",
+   "program": "2026 사사로운 영화리스트 Part 1"
+  },
+  {
+   "date": "2027-01-28",
+   "time": "19:30",
+   "room": "2관",
+   "title": "호수",
+   "url": "https://www.koreafilm.or.kr/movie/PM_010812",
+   "director": "파브리스 아라그노",
+   "year": "2025년",
+   "runtime": "75분",
+   "program": "2026 사사로운 영화리스트 Part 1"
   }
  ],
  "snu": [],
  "postcrossing": {
-  "members": 806080,
-  "traveling": 484817,
-  "received": 89556975
+  "members": 806226,
+  "traveling": 484112,
+  "received": 89564588
  },
  "court": {
   "benches": [
@@ -742,15 +1006,6 @@
   ],
   "hot": [
    {
-    "date": "2026-12-16",
-    "time": "13:50",
-    "title": "근로자퇴직급여보장법위반(피고인 엄성환 외 2 )",
-    "bench": "제27형사부 2026고합115",
-    "apply": "2026.12.09 ~ 2026.12.10 (매일 11시 ~ 17시)",
-    "status": "추첨완료",
-    "seats": "8"
-   },
-   {
     "date": "2026-12-18",
     "time": "10:10",
     "title": "직권남용감금 등(피고인 윤석열 외 11)",
@@ -783,7 +1038,7 @@
     "title": "직권남용감금 등(피고인 윤석열 외 11)",
     "bench": "제27형사부 2025고합1566",
     "apply": "2026.12.17 ~ 2026.12.18 (매일 11시 ~ 17시)",
-    "status": "진행예정",
+    "status": "진행중",
     "seats": "22"
    }
   ]
