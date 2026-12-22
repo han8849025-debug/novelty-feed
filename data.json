@@ -1,28 +1,6 @@
 {
- "updated": "2026-12-22 15:34",
+ "updated": "2026-12-23 01:38",
  "kofa": [
-  {
-   "date": "2026-12-22",
-   "time": "14:00",
-   "room": "2관",
-   "title": "걷기왕",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010796",
-   "director": "백승화",
-   "year": "2016년",
-   "runtime": "93분",
-   "program": "소녀들의 생존기술"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "19:00",
-   "room": "1관",
-   "title": "수연의 선율",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010797",
-   "director": "최종룡",
-   "year": "2024년",
-   "runtime": "108분",
-   "program": "소녀들의 생존기술"
-  },
   {
    "date": "2026-12-23",
    "time": "13:30",
@@ -752,9 +730,9 @@
  ],
  "snu": [],
  "postcrossing": {
-  "members": 806087,
-  "traveling": 485962,
-  "received": 89634345
+  "members": 806190,
+  "traveling": 485211,
+  "received": 89640928
  },
  "court": {
   "benches": [
@@ -1007,7 +985,7 @@
   "hot": []
  },
  "geo": {
-  "updated": "2026-12-22 07:31",
+  "updated": "2026-12-23 01:38",
   "caches": [
    {
     "code": "GC3B4QM",
