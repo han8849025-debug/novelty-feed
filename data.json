@@ -1,39 +1,6 @@
 {
- "updated": "2026-12-23 22:35",
+ "updated": "2026-12-24 05:36",
  "kofa": [
-  {
-   "date": "2026-12-23",
-   "time": "13:30",
-   "room": "1관",
-   "title": "아가미",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010776",
-   "director": "안재훈",
-   "year": "2026년",
-   "runtime": "106분",
-   "program": "매일매일 안재훈: 치유의 힘이 있는 그림, 감동이 있는 빛깔"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "14:00",
-   "room": "2관",
-   "title": "최선의 삶",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010798",
-   "director": "이우정",
-   "year": "2020년",
-   "runtime": "109분",
-   "program": "소녀들의 생존기술"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "19:00",
-   "room": "2관",
-   "title": "산양들",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010799",
-   "director": "유재욱",
-   "year": "2025년",
-   "runtime": "107분",
-   "program": "소녀들의 생존기술"
-  },
   {
    "date": "2026-12-24",
    "time": "12:30",
@@ -730,9 +697,9 @@
  ],
  "snu": [],
  "postcrossing": {
-  "members": 806423,
-  "traveling": 483897,
-  "received": 89652212
+  "members": 806500,
+  "traveling": 480494,
+  "received": 89659192
  },
  "court": {
   "benches": [
@@ -985,7 +952,7 @@
   "hot": []
  },
  "geo": {
-  "updated": "2026-12-23 14:50",
+  "updated": "2026-12-24 05:36",
   "caches": [
    {
     "code": "GC3B4QM",
