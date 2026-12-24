@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 10:22",
+ "updated": "2026-12-24 19:07",
  "kofa": [
   {
    "date": "2026-12-24",
@@ -697,9 +697,9 @@
  ],
  "snu": [],
  "postcrossing": {
-  "members": 806144,
-  "traveling": 479961,
-  "received": 89661447
+  "members": 806219,
+  "traveling": 479470,
+  "received": 89664766
  },
  "court": {
   "benches": [
@@ -952,7 +952,7 @@
   "hot": []
  },
  "geo": {
-  "updated": "2026-12-24 05:36",
+  "updated": "2026-12-24 19:07",
   "caches": [
    {
     "code": "GC3B4QM",
