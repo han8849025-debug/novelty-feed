@@ -1,39 +1,6 @@
 {
- "updated": "2026-12-24 19:07",
+ "updated": "2026-12-25 03:39",
  "kofa": [
-  {
-   "date": "2026-12-24",
-   "time": "12:30",
-   "room": "2관",
-   "title": "성적표의 김민영",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010800",
-   "director": "이재은,임지선",
-   "year": "2021년",
-   "runtime": "94분",
-   "program": "소녀들의 생존기술"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "13:00",
-   "room": "1관",
-   "title": "소중한 날의 꿈",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010773",
-   "director": "안재훈, 한혜진",
-   "year": "2011년",
-   "runtime": "100분",
-   "program": "매일매일 안재훈: 치유의 힘이 있는 그림, 감동이 있는 빛깔"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "15:00",
-   "room": "2관",
-   "title": "지옥만세",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010801",
-   "director": "임오정",
-   "year": "2022년",
-   "runtime": "109분",
-   "program": "소녀들의 생존기술"
-  },
   {
    "date": "2026-12-25",
    "time": "12:30",
@@ -697,9 +664,9 @@
  ],
  "snu": [],
  "postcrossing": {
-  "members": 806219,
-  "traveling": 479470,
-  "received": 89664766
+  "members": 806303,
+  "traveling": 475302,
+  "received": 89672626
  },
  "court": {
   "benches": [
