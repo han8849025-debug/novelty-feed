@@ -1,50 +1,6 @@
 {
- "updated": "2026-12-25 19:17",
+ "updated": "2026-12-26 03:39",
  "kofa": [
-  {
-   "date": "2026-12-25",
-   "time": "12:30",
-   "room": "1관",
-   "title": "아파트 열쇠를 빌려드립니다 (4K)",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010779",
-   "director": "빌리 와일더",
-   "year": "1960년",
-   "runtime": "125분",
-   "program": "영화와 공간: 뉴욕 Part 2"
-  },
-  {
-   "date": "2026-12-25",
-   "time": "15:30",
-   "room": "1관",
-   "title": "해리가 샐리를 만났을 때 (4K)",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010787",
-   "director": "롭 라이너",
-   "year": "1989년",
-   "runtime": "96분",
-   "program": "영화와 공간: 뉴욕 Part 2"
-  },
-  {
-   "date": "2026-12-25",
-   "time": "18:00",
-   "room": "1관",
-   "title": "나홀로 집에 2 (4K)",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010790",
-   "director": "크리스 컬럼버스",
-   "year": "1992년",
-   "runtime": "118분",
-   "program": "영화와 공간: 뉴욕 Part 2"
-  },
-  {
-   "date": "2026-12-25",
-   "time": "19:30",
-   "room": "2관",
-   "title": "무녀도",
-   "url": "https://www.koreafilm.or.kr/movie/PM_010775",
-   "director": "안재훈",
-   "year": "2021년",
-   "runtime": "85분",
-   "program": "매일매일 안재훈: 치유의 힘이 있는 그림, 감동이 있는 빛깔"
-  },
   {
    "date": "2026-12-26",
    "time": "13:30",
@@ -664,9 +620,9 @@
  ],
  "snu": [],
  "postcrossing": {
-  "members": 805982,
-  "traveling": 473933,
-  "received": 89678038
+  "members": 806056,
+  "traveling": 474196,
+  "received": 89681529
  },
  "court": {
   "benches": [
@@ -919,7 +875,7 @@
   "hot": []
  },
  "geo": {
-  "updated": "2026-12-25 10:14",
+  "updated": "2026-12-26 03:39",
   "caches": [
    {
     "code": "GC3B4QM",
